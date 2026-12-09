@@ -38,5 +38,10 @@
     "at": "2026-12-08T23:52:07.768062+00:00",
     "reason": "overdue",
     "status": "skipped"
+  },
+  "2026-12-09-hiring-openai": {
+    "at": "2026-12-09T23:52:46.748845+00:00",
+    "reason": "overdue",
+    "status": "skipped"
   }
 }
