@@ -53,5 +53,10 @@
     "at": "2026-12-11T23:22:06.344298+00:00",
     "reason": "overdue",
     "status": "skipped"
+  },
+  "2026-12-12-apple-ipo": {
+    "at": "2026-12-13T04:46:46.280420+00:00",
+    "reason": "overdue",
+    "status": "skipped"
   }
 }
