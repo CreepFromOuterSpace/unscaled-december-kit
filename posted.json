@@ -93,5 +93,10 @@
     "at": "2026-12-22T01:42:25.754749+00:00",
     "reason": "overdue",
     "status": "skipped"
+  },
+  "2026-12-22-nike-35-logo": {
+    "at": "2026-12-22T21:01:44.494666+00:00",
+    "reason": "overdue",
+    "status": "skipped"
   }
 }
