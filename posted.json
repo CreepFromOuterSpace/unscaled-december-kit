@@ -98,5 +98,10 @@
     "at": "2026-12-22T21:01:44.494666+00:00",
     "reason": "overdue",
     "status": "skipped"
+  },
+  "2026-12-23-hiring-figma": {
+    "at": "2026-12-23T20:41:18.543810+00:00",
+    "reason": "overdue",
+    "status": "skipped"
   }
 }
