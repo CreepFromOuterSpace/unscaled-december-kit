@@ -103,5 +103,10 @@
     "at": "2026-12-23T20:41:18.543810+00:00",
     "reason": "overdue",
     "status": "skipped"
+  },
+  "2026-12-24-metcalfes-law": {
+    "at": "2026-12-25T00:17:51.461340+00:00",
+    "reason": "overdue",
+    "status": "skipped"
   }
 }
